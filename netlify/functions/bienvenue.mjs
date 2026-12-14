@@ -27,7 +27,7 @@ export default async (request) => {
 
     return new Response(
       JSON.stringify({
-        message: `Bonjour ${nom} ! Votre demande a été traitée par le serveur Cloud.`
+        message: `Bonjour ${nom} ! Votre demande a été traitée par le serveur Cloud. N ous somme ravie d'avoir pu vous aider`
       }),
       {
         status: 200,
